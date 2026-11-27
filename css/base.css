@@ -1,0 +1,64 @@
+/* El Templo de los Ecos — tipografías, variables y estilos base */
+
+@font-face {
+  font-family: "Gotica";
+  src: url("../assets/fonts/jacquard24.woff2") format("woff2");
+  font-display: block
+}
+
+@font-face {
+  font-family: "Pixel";
+  src: url("../assets/fonts/jersey15.woff2") format("woff2");
+  font-display: block
+}
+
+:root {
+  --bg: #0a0709;
+  --panel: #16101399;
+  --oro: #e2c48a;
+  --oro2: #f6e3b8;
+  --crema: #efe5d0;
+  --gris: #a89d8c;
+  --sangre: #b3263a;
+  --brasa: #ff8a3d;
+  --linea: #3a2c26
+}
+
+* {
+  box-sizing: border-box
+}
+
+html {
+  scroll-behavior: smooth
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--crema);
+  font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  overflow-x: hidden
+}
+
+img {
+  display: block;
+  max-width: 100%
+}
+
+.pix {
+  image-rendering: pixelated
+}
+
+a {
+  color: var(--oro)
+}
+
+.gotica {
+  font-family: "Gotica", serif;
+  font-weight: 400
+}
+
+.pixel {
+  font-family: "Pixel", monospace;
+  letter-spacing: .5px
+}

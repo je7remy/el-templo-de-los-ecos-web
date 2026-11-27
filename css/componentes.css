@@ -1,0 +1,304 @@
+/* El Templo de los Ecos — pantalla de carga, navegación y control de sonido */
+
+/* ---------- carga ---------- */
+#carga {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: #050304;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  transition: clip-path 1.1s cubic-bezier(.77, 0, .18, 1);
+  clip-path: inset(0 0 0 0)
+}
+
+#carga.fuera {
+  clip-path: inset(0 0 100% 0)
+}
+
+#carga .corre {
+  width: 80px;
+  height: 112px;
+  background: url("../assets/img/sprites/prota.png") 0 0/480px 112px;
+  animation: corre .7s steps(6) infinite
+}
+
+@keyframes corre {
+  to {
+    background-position: -480px 0
+  }
+}
+
+#carga .barra {
+  width: min(320px, 70vw);
+  height: 6px;
+  background: #1d1417;
+  border: 1px solid var(--linea);
+  position: relative;
+  overflow: hidden
+}
+
+#carga .barra i {
+  position: absolute;
+  inset: 0;
+  width: 0;
+  background: linear-gradient(90deg, #7a2a10, var(--brasa), #ffd27a);
+  box-shadow: 0 0 14px var(--brasa)
+}
+
+#carga p {
+  margin: 0;
+  color: var(--gris)
+}
+
+#carga .num {
+  font-size: 22px;
+  color: var(--oro)
+}
+
+/* ---------- navegación ---------- */
+#progreso {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0;
+  z-index: 60;
+  background: linear-gradient(90deg, var(--sangre), var(--brasa));
+  box-shadow: 0 0 10px var(--brasa)
+}
+
+nav.arriba {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px clamp(16px, 4vw, 48px);
+  transition: background .4s, padding .4s
+}
+
+nav.arriba.solida {
+  background: rgba(8, 5, 7, .85);
+  backdrop-filter: blur(8px);
+  padding-top: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--linea)
+}
+
+nav.arriba .marca {
+  font-size: 26px;
+  color: var(--oro);
+  text-decoration: none;
+  white-space: nowrap
+}
+
+nav.arriba ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  list-style: none;
+  margin: 0;
+  padding: 0
+}
+
+nav.arriba ul a {
+  font-family: "Pixel", monospace;
+  font-size: 19px;
+  color: var(--gris);
+  text-decoration: none;
+  position: relative;
+  padding: 4px 0
+}
+
+nav.arriba ul a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--oro);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .35s
+}
+
+nav.arriba ul a:hover,
+nav.arriba ul a.activo {
+  color: var(--oro2)
+}
+
+nav.arriba ul a:hover::after,
+nav.arriba ul a.activo::after {
+  transform: scaleX(1)
+}
+
+#puntos {
+  position: fixed;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  gap: 14px
+}
+
+#puntos a {
+  width: 12px;
+  height: 12px;
+  border: 1px solid var(--oro);
+  transform: rotate(45deg);
+  display: block;
+  transition: .3s
+}
+
+#puntos a.activo {
+  background: var(--oro);
+  box-shadow: 0 0 12px var(--oro);
+  transform: rotate(45deg) scale(1.25)
+}
+
+/* ---------- sonido ---------- */
+#carga .umbral {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(16px);
+  transition: 1s
+}
+
+#carga.elige .umbral {
+  display: flex;
+  animation: surge 1s forwards
+}
+
+#carga.elige .barra,
+#carga.elige .num,
+#carga.elige #cargaMsg {
+  display: none
+}
+
+@keyframes surge {
+  to {
+    opacity: 1;
+    transform: none
+  }
+}
+
+#carga .aviso {
+  font-size: clamp(36px, 6vw, 64px);
+  color: var(--oro2);
+  margin: 0;
+  text-shadow: 0 0 24px rgba(179, 38, 58, .6);
+  animation: latir 3.5s ease-in-out infinite
+}
+
+@keyframes latir {
+  50% {
+    text-shadow: 0 0 44px rgba(179, 38, 58, .95)
+  }
+}
+
+#carga .sub {
+  margin: 0 0 14px;
+  color: var(--gris);
+  font-size: 20px
+}
+
+#carga .opciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  justify-content: center
+}
+
+#carga button.boton {
+  cursor: pointer
+}
+
+#sonido {
+  position: fixed;
+  left: 18px;
+  bottom: 18px;
+  z-index: 55;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 0 14px;
+  background: rgba(10, 6, 8, .75);
+  border: 1px solid var(--linea);
+  color: var(--gris);
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  transition: .3s
+}
+
+#sonido:hover {
+  border-color: var(--oro);
+  color: var(--oro2)
+}
+
+#sonido .pixel {
+  font-size: 18px
+}
+
+#sonido .barras {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 18px
+}
+
+#sonido .barras i {
+  width: 3px;
+  height: 4px;
+  background: var(--gris);
+  transition: height .3s
+}
+
+#sonido[aria-pressed="true"] {
+  color: var(--oro2);
+  border-color: var(--oro)
+}
+
+#sonido[aria-pressed="true"] .barras i {
+  background: var(--brasa);
+  animation: eq 1.1s ease-in-out infinite
+}
+
+#sonido[aria-pressed="true"] .barras i:nth-child(2) {
+  animation-delay: -.4s
+}
+
+#sonido[aria-pressed="true"] .barras i:nth-child(3) {
+  animation-delay: -.8s
+}
+
+#sonido[aria-pressed="true"] .barras i:nth-child(4) {
+  animation-delay: -.2s
+}
+
+@keyframes eq {
+
+  0%,
+  100% {
+    height: 4px
+  }
+
+  50% {
+    height: 18px
+  }
+}

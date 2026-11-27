@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El Templo de los Ecos · Roguelite de terror cósmico</title>
+  <meta name="description" content="Despiertas a oscuras en un templo que se alimenta de almas. Cada entidad obedece una regla: apréndelas y sobrevive a diez pisos.">
+  <meta name="theme-color" content="#0a0709">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Vista previa al compartir el enlace -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="El Templo de los Ecos">
+  <meta property="og:description" content="Roguelite de terror cósmico en pixel art. Cada entidad obedece una regla.">
+  <meta property="og:image" content="https://je7remy.github.io/el-templo-de-los-ecos-web/assets/img/capsulas/compartir.jpg">
+  <meta property="og:url" content="https://je7remy.github.io/el-templo-de-los-ecos-web/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preload" href="assets/fonts/jacquard24.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jersey15.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/fondos/portada.webp" as="image">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/secciones.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+
+<div id="carga" role="status" aria-live="polite">
+ <div class="corre pix" aria-hidden="true"></div>
+ <div class="barra"><i></i></div>
+ <p class="pixel num">0 %</p>
+ <p class="pixel" id="cargaMsg">Encendiendo la antorcha…</p>
+ <div class="umbral" id="umbral">
+  <p class="gotica aviso">Este templo se escucha</p>
+  <p class="pixel sub">Mejor con auriculares, a oscuras</p>
+  <div class="opciones">
+   <button type="button" class="boton" id="conSonido">Entrar con sonido</button>
+   <button type="button" class="boton sec" id="sinSonido">Entrar en silencio</button>
+  </div>
+ </div>
+</div>
+<button type="button" id="sonido" aria-pressed="false" aria-label="Activar sonido"><span class="barras" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="pixel" id="sonidoTxt">SONIDO: NO</span></button>
+
+<div id="progreso" aria-hidden="true"></div>
+<nav class="arriba" aria-label="Secciones">
+ <a class="marca gotica" href="#inicio">El Templo de los Ecos</a>
+ <ul>
+  <li><a href="#historia">Historia</a></li>
+  <li><a href="#entidades">Entidades</a></li>
+  <li><a href="#pisos">Pisos</a></li>
+  <li><a href="#galeria">Galería</a></li>
+  <li><a href="#rasgos">Características</a></li>
+  <li><a href="#vigilia">Vigilia</a></li>
+  <li><a href="#comprar">Comprar</a></li>
+ </ul>
+</nav>
+<div id="puntos" aria-hidden="true"></div>
+
+<header id="inicio">
+ <div class="fondo" aria-hidden="true"></div>
+ <canvas id="brasas" aria-hidden="true"></canvas>
+ <div id="sombra" aria-hidden="true"></div>
+ <div class="vigia pix" aria-hidden="true"></div>
+ <div class="contenido">
+  <p class="rotulo">ROGUELITE DE TERROR CÓSMICO</p>
+  <h1 id="titulo" class="gotica" aria-label="El Templo de los Ecos">El Templo de los Ecos</h1>
+  <p id="lema"></p>
+  <div class="botones">
+   <a class="boton" href="#comprar">Comprar · [PRECIO]</a>
+   <a class="boton sec" href="#galeria">Ver capturas</a>
+  </div>
+ </div>
+ <a class="bajar" href="#historia">Desciende<i></i></a>
+</header>
+
+<section id="historia">
+ <div class="ancho">
+  <p class="rotulo aparece">LA HISTORIA</p>
+  <p class="cita aparece" style="--d:1">Despiertas a oscuras en un templo que se <em>alimenta de almas</em>.</p>
+  <div class="cols">
+   <p class="aparece" style="--d:2">Sin recuerdos, con unos fósforos y la madera justa para una antorcha. Las almas de los que llegaron antes flotan sobre sus cuerpos. Recogerlas abre las puertas; quedarte quieto en el sitio equivocado te mata.</p>
+   <p class="aparece" style="--d:3">Aquí la fuerza ayuda, pero entender ayuda más. Cada entidad obedece una regla, y aprenderla vale tanto como cualquier arma.</p>
+   <p class="aparece" style="--d:4">No bajas solo. Los peregrinos te piden ayuda, te siguen o te traicionan. Al final del primer arco, tu marca decide de qué lado luchan.</p>
+  </div>
+ </div>
+</section>
+
+<section id="entidades">
+ <div class="ancho">
+  <p class="rotulo aparece">LAS ENTIDADES</p>
+  <h2 class="aparece" style="--d:1">Cada una obedece una regla</h2>
+  <div class="escena aparece" style="--d:2">
+   <div class="telon" id="telon" aria-hidden="true"></div>
+   <div class="figura"><div class="aura" id="aura"></div><div class="sprite" id="sprite" role="img"></div></div>
+   <div class="info" aria-live="polite">
+    <div class="num pixel" id="entNum"></div>
+    <div class="nombre" id="entNombre"></div>
+    <div class="regla" id="entRegla"></div>
+    <p class="texto" id="entTexto"></p>
+    <div class="lista" id="entLista"></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="pisos">
+ <div class="ancho">
+  <p class="rotulo aparece">EL DESCENSO</p>
+  <h2 class="aparece" style="--d:1">Diez pisos, diez maneras de morir</h2>
+  <div class="acordeon aparece" style="--d:2" id="acordeon"></div>
+ </div>
+</section>
+
+<section id="galeria">
+ <div class="ancho">
+  <p class="rotulo aparece">GALERÍA</p>
+  <h2 class="aparece" style="--d:1">Lo que te espera abajo</h2>
+  <div class="cortina" id="galCortina">
+   <div class="marco" id="marco">
+    <div class="pie" id="galPie"></div>
+    <button class="flecha izq" id="galIzq" aria-label="Anterior">‹</button>
+    <button class="flecha der" id="galDer" aria-label="Siguiente">›</button>
+   </div>
+  </div>
+  <div class="tiras" id="tiras"></div>
+ </div>
+</section>
+
+<section id="rasgos">
+ <div class="ancho">
+  <p class="rotulo aparece">CARACTERÍSTICAS</p>
+  <h2 class="aparece" style="--d:1">Entender es sobrevivir</h2>
+  <div class="cifras aparece" style="--d:2">
+   <div><span data-cuenta="10">0</span><small>pisos</small></div>
+   <div><span data-cuenta="41">0</span><small>salas</small></div>
+   <div><span data-cuenta="5">0</span><small>armas</small></div>
+   <div><span data-cuenta="2">0</span><small>idiomas</small></div>
+  </div>
+  <div class="rejilla">
+   <div class="carta aparece" style="--d:0"><div class="ic">I</div><h3>Reglas, no fuerza</h3><p>Luz, fuego, mirada, ruido y movimiento cambian cada combate.</p></div>
+   <div class="carta aparece" style="--d:1"><div class="ic">II</div><h3>Antorcha y penumbra</h3><p>La luz te guía, pero también te delata. Apagarla te esconde y te ciega.</p></div>
+   <div class="carta aparece" style="--d:2"><div class="ic">III</div><h3>Bendición o maldición</h3><p>Ayuda o abandona a los peregrinos: tu marca decide de qué lado luchan.</p></div>
+   <div class="carta aparece" style="--d:3"><div class="ic">IV</div><h3>Muerte 50/50</h3><p>Tu alma regresa con sus recuerdos, o es absorbida y despierta otra persona.</p></div>
+   <div class="carta aparece" style="--d:4"><div class="ic">V</div><h3>Armas, equipo y Ecos</h3><p>Todo lo que llevas se ve en tu personaje; los Ecos se acumulan piso a piso.</p></div>
+   <div class="carta aparece" style="--d:5"><div class="ic">VI</div><h3>Juega como quieras</h3><p>Personaje propio, español e inglés, mando, teclado o pantalla táctil.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="vigilia">
+ <div class="ancho dos">
+  <div>
+   <p class="rotulo aparece">MODO VIGILIA</p>
+   <h2 class="aparece" style="--d:1">La noche no termina</h2>
+   <p class="aparece" style="--d:2">Defiende tu celda fase tras fase: duerme para reunir ecos, levanta centinelas y campanas, repara la puerta. Cada cinco fases llega un jefe, y cada fase superada te da botín para la campaña.</p>
+  </div>
+  <img class="captura cortina" src="assets/img/capturas/vigilia.webp" width="1600" height="900" loading="lazy" alt="La Vigilia: centinelas y campanas defienden la celda">
+ </div>
+</section>
+
+<section id="comprar">
+ <div class="ancho">
+  <img class="capsula aparece" src="assets/img/capsulas/cabecera.webp" width="920" height="430" loading="lazy" alt="Cápsula de El Templo de los Ecos">
+  <p class="precio aparece" style="--d:1">[PRECIO] · Windows · Linux · Android</p>
+  <div class="botones aparece" style="--d:2">
+   <a class="boton" href="#comprar">Comprar</a>
+   <a class="boton sec" href="#comprar">Añadir a la lista de deseados</a>
+  </div>
+  <div class="datos">
+   <div class="caja aparece" style="--d:0"><h3>Requisitos mínimos</h3>
+    <table><tbody>
+     <tr><th scope="row">Sistema</th><td>Windows 10/11 o Linux, 64 bits</td></tr>
+     <tr><th scope="row">CPU</th><td>x86_64 con SSE4.2</td></tr>
+     <tr><th scope="row">Gráficos</th><td>OpenGL 3.3 (Intel HD 2500 o similar)</td></tr>
+     <tr><th scope="row">Memoria</th><td>2 GB de RAM</td></tr>
+     <tr><th scope="row">Disco</th><td>200 MB</td></tr>
+    </tbody></table></div>
+   <div class="caja aparece" style="--d:1"><h3>Ficha</h3>
+    <table><tbody>
+     <tr><th scope="row">Desarrollador</th><td>Jeremy De La Cruz (@je7remy)</td></tr>
+     <tr><th scope="row">Lanzamiento</th><td>[FECHA]</td></tr>
+     <tr><th scope="row">Estado</th><td>Alpha · v0.5.42</td></tr>
+     <tr><th scope="row">Contenido</th><td>Sangre, violencia y terror</td></tr>
+    </tbody></table>
+    <div class="etiquetas" style="margin-top:12px"><span>Roguelite</span><span>Terror</span><span>Pixel art</span><span>Vista cenital</span><span>Fantasía oscura</span><span>Lovecraftiano</span></div></div>
+   <div class="caja aparece" style="--d:2"><h3>Créditos</h3>
+    <p>Escenario: Knowledge Temple, por pingupollas (<a href="https://pingupollas.itch.io/knowledge-temple">pingupollas.itch.io/knowledge-temple</a>). Proyectiles: GothicVania Church Pack, por Luis Zuno. Sonidos y controles táctiles: Kenney (CC0). Tipografías: Jacquard 24 y Jersey 15, The Soft Type Project (OFL).</p></div>
+  </div>
+ </div>
+</section>
+<footer>Vista previa de la página de tienda · maqueta, no es una tienda real</footer>
+<noscript><p style="text-align:center;padding:20px">Esta página necesita JavaScript para sus animaciones y su sonido.</p></noscript>
+</body>
+</html>
