@@ -1,0 +1,28 @@
+// Botones «Probar la demo»: llevan a itch.io cuando ENLACE_ITCH tiene valor.
+
+import { ENLACE_ITCH } from './config.js';
+
+export function iniciarDemo() {
+  const botones = document.querySelectorAll('[data-itch]');
+  const estado = document.getElementById('demoEstado');
+
+  if (ENLACE_ITCH) {
+    botones.forEach((b) => {
+      b.href = ENLACE_ITCH;
+      b.target = '_blank';
+      b.rel = 'noopener';
+    });
+    estado.textContent = 'Demo gratuita para Windows · en itch.io';
+    return;
+  }
+
+  botones.forEach((b) => {
+    b.textContent = 'Demo próximamente';
+    b.setAttribute('aria-disabled', 'true');
+    b.classList.add('pronto');
+    b.addEventListener('click', (e) => {
+      // En la portada lleva a la sección de la demo; allí no hace nada.
+      if (b.closest('#demo')) e.preventDefault();
+    });
+  });
+}

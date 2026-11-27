@@ -9,6 +9,7 @@ import { iniciarEntidades } from './entidades.js';
 import { iniciarPisos } from './pisos.js';
 import { iniciarGaleria } from './galeria.js';
 import { iniciarInterfaz } from './interfaz.js';
+import { iniciarDemo } from './demo.js';
 
 iniciarAudio();
 iniciarPortada();
@@ -18,4 +19,5 @@ iniciarEntidades();
 iniciarPisos();
 iniciarGaleria();
 iniciarInterfaz();
+iniciarDemo();
 iniciarCarga(escribirLema);

@@ -18,6 +18,7 @@ Es un sitio estático (HTML, CSS y JavaScript sin dependencias ni paso de compil
 │   └── responsive.css    Móvil y movimiento reducido
 ├── js/                   Módulos ES (type="module")
 │   ├── main.js           Punto de entrada: arranca cada parte
+│   ├── config.js         Enlace de la demo en itch.io
 │   ├── datos.js          Textos e imágenes de entidades, pisos y galería
 │   ├── util.js           Utilidades compartidas
 │   ├── audio.js          Música, capa generativa de terror cósmico y efectos
@@ -28,7 +29,8 @@ Es un sitio estático (HTML, CSS y JavaScript sin dependencias ni paso de compil
 │   ├── entidades.js      Selector de entidades
 │   ├── pisos.js          Acordeón de los diez pisos
 │   ├── galeria.js        Galería de capturas
-│   └── interfaz.js       Cartas 3D y sonidos de la interfaz
+│   ├── interfaz.js       Cartas 3D y sonidos de la interfaz
+│   └── demo.js           Botones de la demo: enlazan a itch.io
 ├── assets/
 │   ├── img/
 │   │   ├── capturas/     Capturas 1600×900 y miniaturas 480×270 (WebP)
@@ -68,7 +70,7 @@ Si el repositorio se llama de otra forma, cambia esa dirección en `index.html` 
 
 - **Textos de entidades, pisos y galería:** `js/datos.js`.
 - **Textos fijos** (historia, características, Vigilia, compra): `index.html`.
-- **Precio y fecha:** busca `[PRECIO]` y `[FECHA]` en `index.html`.
+- **Enlace de la demo en itch.io:** `ENLACE_ITCH` en `js/config.js`. Mientras esté vacío, los botones dicen «Demo próximamente».
 - **Colores:** variables al principio de `css/base.css`.
 - **Qué secciones suenan con la pista de tensión:** `SECCIONES_TENSION` en `js/audio.js`.
 

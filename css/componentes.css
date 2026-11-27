@@ -302,3 +302,14 @@ nav.arriba ul a.activo::after {
     height: 18px
   }
 }
+
+/* botón de la demo sin enlace todavía */
+.boton.pronto {
+  background: #3a2026;
+  border-color: #6a3a42;
+  color: #d8c9b4;
+}
+
+.boton.pronto::before {
+  display: none
+}

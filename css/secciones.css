@@ -837,13 +837,13 @@ h2 {
 }
 
 /* compra */
-#comprar {
+#demo {
   text-align: center;
   background: radial-gradient(ellipse at 50% 100%, #3a1016 0, transparent 60%), var(--bg);
   overflow: hidden
 }
 
-#comprar .capsula {
+#demo .capsula {
   max-width: 620px;
   margin: 0 auto 30px;
   border: 1px solid var(--linea);
@@ -851,14 +851,14 @@ h2 {
   animation: flota 7s ease-in-out infinite
 }
 
-#comprar .precio {
+#demo .precio {
   font-family: "Pixel", monospace;
   font-size: 28px;
   color: var(--oro2);
   margin: 0 0 20px
 }
 
-#comprar .botones {
+#demo .botones {
   justify-content: center;
   opacity: 1;
   transform: none
