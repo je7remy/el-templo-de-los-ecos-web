@@ -12,7 +12,7 @@ export function iniciarDemo() {
       b.target = '_blank';
       b.rel = 'noopener';
     });
-    estado.textContent = 'Demo gratuita para Windows · en itch.io';
+    estado.textContent = 'Demo gratuita para Windows, Linux y Android · en itch.io';
     return;
   }
 
