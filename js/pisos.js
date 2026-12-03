@@ -1,4 +1,4 @@
-// Acordeón de los diez pisos: el que señalas se abre con su captura.
+// Acordeón de los pisos (I-X y el resto del descenso): el que señalas se abre con su captura.
 
 import { pisos } from './datos.js';
 import { sonar } from './audio.js';

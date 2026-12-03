@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>El Templo de los Ecos · Roguelite de terror cósmico</title>
-  <meta name="description" content="Despiertas a oscuras en un templo que se alimenta de almas. Cada entidad obedece una regla: apréndelas y sobrevive a diez pisos.">
+  <meta name="description" content="Despiertas a oscuras en un templo que se alimenta de almas. Cada entidad obedece una regla: apréndelas y baja los 27 pisos.">
   <meta name="theme-color" content="#0a0709">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 
@@ -110,7 +110,7 @@
 <section id="pisos">
  <div class="ancho">
   <p class="rotulo aparece">EL DESCENSO</p>
-  <h2 class="aparece" style="--d:1">Diez pisos, diez maneras de morir</h2>
+  <h2 class="aparece" style="--d:1">Veintisiete pisos, una sola dirección: abajo</h2>
   <div class="acordeon aparece" style="--d:2" id="acordeon"></div>
  </div>
 </section>
@@ -135,9 +135,9 @@
   <p class="rotulo aparece">CARACTERÍSTICAS</p>
   <h2 class="aparece" style="--d:1">Entender es sobrevivir</h2>
   <div class="cifras aparece" style="--d:2">
-   <div><span data-cuenta="10">0</span><small>pisos</small></div>
-   <div><span data-cuenta="41">0</span><small>salas</small></div>
-   <div><span data-cuenta="5">0</span><small>armas</small></div>
+   <div><span data-cuenta="27">0</span><small>pisos</small></div>
+   <div><span data-cuenta="108">0</span><small>salas</small></div>
+   <div><span data-cuenta="10">0</span><small>armas</small></div>
    <div><span data-cuenta="2">0</span><small>idiomas</small></div>
   </div>
   <div class="rejilla">
@@ -146,7 +146,9 @@
    <div class="carta aparece" style="--d:2"><div class="ic">III</div><h3>Bendición o maldición</h3><p>Ayuda o abandona a los peregrinos: tu marca decide de qué lado luchan.</p></div>
    <div class="carta aparece" style="--d:3"><div class="ic">IV</div><h3>Muerte 50/50</h3><p>Tu alma regresa con sus recuerdos, o es absorbida y despierta otra persona.</p></div>
    <div class="carta aparece" style="--d:4"><div class="ic">V</div><h3>Armas, equipo y Ecos</h3><p>Todo lo que llevas se ve en tu personaje; los Ecos se acumulan piso a piso.</p></div>
-   <div class="carta aparece" style="--d:5"><div class="ic">VI</div><h3>Juega como quieras</h3><p>Personaje propio, español e inglés, con mando o con teclado y ratón.</p></div>
+   <div class="carta aparece" style="--d:5"><div class="ic">VI</div><h3>Juega como quieras</h3><p>Personaje propio, español e inglés, con teclado y ratón, mando o pantalla táctil.</p></div>
+   <div class="carta aparece" style="--d:6"><div class="ic">VII</div><h3>Las almas se gastan</h3><p>Ofrécelas en el Altar, viste ropa con dones en el Taller y desbloquea el Códice, los contratos y el descenso semanal.</p></div>
+   <div class="carta aparece" style="--d:7"><div class="ic">VIII</div><h3>Ranking y nube</h3><p>Compite por almas en el ranking global y guarda tu partida en la nube para seguir en otro equipo.</p></div>
   </div>
  </div>
 </section>
@@ -165,9 +167,10 @@
 <section id="demo">
  <div class="ancho">
   <img class="capsula aparece" src="assets/img/capsulas/cabecera.webp" width="920" height="430" loading="lazy" alt="Cápsula de El Templo de los Ecos">
-  <p class="precio aparece" style="--d:1" id="demoEstado">Demo gratuita para Windows, Linux y Android · en itch.io</p>
+  <p class="precio aparece" style="--d:1" id="demoEstado">Demo gratuita para Windows, Linux y Android · en itch.io y Game Jolt</p>
   <div class="botones aparece" style="--d:2">
    <a class="boton" href="#demo" data-itch>Probar la demo</a>
+   <a class="boton" href="https://gamejolt.com/games/el-templo-de-los-ecos/1125296" target="_blank" rel="noopener">Game Jolt</a>
   </div>
   <div class="datos">
    <div class="caja aparece" style="--d:0"><h3>Requisitos mínimos</h3>
@@ -181,16 +184,16 @@
    <div class="caja aparece" style="--d:1"><h3>Ficha</h3>
     <table><tbody>
      <tr><th scope="row">Desarrollador</th><td>Jeremy De La Cruz (@je7remy)</td></tr>
-     <tr><th scope="row">Estado</th><td>Alpha · v0.5.64</td></tr>
+     <tr><th scope="row">Estado</th><td>Demo pública · v0.6.5</td></tr>
      <tr><th scope="row">Contenido</th><td>Sangre, violencia y terror</td></tr>
     </tbody></table>
     <div class="etiquetas" style="margin-top:12px"><span>Roguelite</span><span>Terror</span><span>Pixel art</span><span>Vista cenital</span><span>Fantasía oscura</span><span>Lovecraftiano</span></div></div>
    <div class="caja aparece" style="--d:2"><h3>Créditos</h3>
-    <p>Escenario: Knowledge Temple, por pingupollas (<a href="https://pingupollas.itch.io/knowledge-temple">pingupollas.itch.io/knowledge-temple</a>). Proyectiles: GothicVania Church Pack, por Luis Zuno. Sonidos y controles táctiles: Kenney (CC0). Tipografías: Jacquard 24 y Jersey 15, The Soft Type Project (OFL).</p></div>
+    <p>Escenario: Knowledge Temple, por pingupollas (<a href="https://pingupollas.itch.io/knowledge-temple">pingupollas.itch.io/knowledge-temple</a>). Proyectiles: GothicVania Church Pack, por Luis Zuno. Sonidos y controles táctiles: Kenney (CC0). Tipografías: Jacquard 24 y Jersey 15, The Soft Type Project (OFL). Los créditos completos de todos los packs están en el propio juego.</p></div>
   </div>
  </div>
 </section>
-<footer>Vista previa de la página de tienda · maqueta, no es una tienda real</footer>
+<footer>Página oficial de El Templo de los Ecos · la demo se descarga en itch.io y Game Jolt</footer>
 <noscript><p style="text-align:center;padding:20px">Esta página necesita JavaScript para sus animaciones y su sonido.</p></noscript>
 </body>
 </html>

@@ -5,6 +5,8 @@ Es un sitio estático (HTML, CSS y JavaScript sin dependencias ni paso de compil
 
 **En línea:** https://je7remy.github.io/el-templo-de-los-ecos-web/
 
+**Demo:** [itch.io](https://je7remy.itch.io/el-templo-de-los-ecos) · [Game Jolt](https://gamejolt.com/games/el-templo-de-los-ecos/1125296)
+
 ## Estructura
 
 ```
@@ -27,7 +29,7 @@ Es un sitio estático (HTML, CSS y JavaScript sin dependencias ni paso de compil
 │   ├── navegacion.js     Progreso, menú y sección activa
 │   ├── revelar.js        Animaciones al bajar
 │   ├── entidades.js      Selector de entidades
-│   ├── pisos.js          Acordeón de los diez pisos
+│   ├── pisos.js          Acordeón de los pisos
 │   ├── galeria.js        Galería de capturas
 │   ├── interfaz.js       Cartas 3D y sonidos de la interfaz
 │   └── demo.js           Botones de la demo: enlazan a itch.io
