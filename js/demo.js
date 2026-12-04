@@ -1,4 +1,4 @@
-// Botones «Probar la demo»: llevan a itch.io cuando ENLACE_ITCH tiene valor.
+// Botones «Jugar gratis en el navegador»: llevan a itch.io cuando ENLACE_ITCH tiene valor.
 
 import { ENLACE_ITCH } from './config.js';
 
@@ -12,7 +12,7 @@ export function iniciarDemo() {
       b.target = '_blank';
       b.rel = 'noopener';
     });
-    estado.textContent = 'Demo gratuita para Windows, Linux y Android · en itch.io y Game Jolt';
+    estado.textContent = 'Se juega gratis en el navegador, sin instalar nada · también para Windows, Linux y Android · en itch.io';
     return;
   }
 
