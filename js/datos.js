@@ -63,7 +63,8 @@ export const pisos = [
   { rom: 'VIII', nombre: 'Las Salas que Cambian', texto: 'Las salas del primer piso, alteradas. Una inscripción con tu nombre miente.' },
   { rom: 'IX', nombre: 'El Coloso del Pórtico', texto: 'Arietes que embisten en línea recta y un coloso que solo cae con las columnas.', fondo: CAPTURAS + 'coloso.webp' },
   { rom: 'X', nombre: 'La Cosecha', texto: 'Enciende los braseros del ritual. El Hermano Mayor te espera con tres reglas robadas.', fondo: CAPTURAS + 'hermano-mayor.webp' },
-  { rom: 'XI+', nombre: 'Más abajo', texto: 'Diecisiete pisos más: un sótano de hormigón, un bosque bajo un cielo pintado, una cumbre helada, una isla, el mar, el vientre de una ballena, un desierto bajo tierra y las Siete Puertas.', fondo: CAPTURAS + 'cumbre.webp' },
+  { rom: 'II', arco: true, nombre: 'Más abajo · pisos XI-XXVII', texto: 'Diecisiete pisos del juego completo: un sótano de hormigón, un bosque bajo un cielo pintado, una cumbre helada, una isla, el mar, el vientre de una ballena, un desierto bajo tierra y las Siete Puertas.', fondo: CAPTURAS + 'cumbre.webp' },
+  { rom: 'III', arco: true, nombre: 'Lo que hay debajo · pisos XXVIII-XXXVII', texto: 'Diez pisos más, hasta el corazón del templo: el archivo de las vidas, un mercado de mil caras, un río que pesca almas, un coro de hermanos y la Fuente. Cuatro finales según lo que decidas.', fondo: CAPTURAS + 'pescador.webp' },
 ];
 
 export const galeria = [
@@ -76,6 +77,9 @@ export const galeria = [
   { img: 'cumbre', pie: 'XV-1 · La Cumbre Helada: la tormenta no deja ver y el frío te come la vida.' },
   { img: 'isla', pie: 'XX-1 · La Isla de los Ahogados: un árbol con frutas de todos los colores.' },
   { img: 'mar', pie: 'XXI-1 · El Mar de los Fantasmas: un bote sin remos y una corriente que no pregunta.' },
+  { img: 'pescador', pie: 'XXXIV-4 · El Gran Pescador: enciende un farol para que se enrede; Roque pelea a tu lado.' },
+  { img: 'coro', pie: 'XXXV-1 · El Coro de los Hermanos: si solo caminas, son muros.' },
+  { img: 'primer-hermano', pie: 'XXXV-4 · El Primer Hermano copia lo último que hiciste.' },
   { img: 'vigilia', pie: 'La Vigilia: centinelas y campanas contra las fases sin fin.' },
 ].map((g) => ({ ...g, grande: CAPTURAS + g.img + '.webp', mini: CAPTURAS + g.img + '-mini.webp' }));
 

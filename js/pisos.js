@@ -11,12 +11,17 @@ export function iniciarPisos() {
     d.className = 'piso' + (k === 0 ? ' abierto' : '');
     d.tabIndex = 0;
     d.setAttribute('role', 'button');
-    d.setAttribute('aria-label', `Piso ${p.rom}: ${p.nombre}`);
+    d.setAttribute('aria-label', `${p.arco ? 'Arco' : 'Piso'} ${p.rom}: ${p.nombre}`);
     if (p.fondo) d.style.backgroundImage = `url(${p.fondo})`;
 
     const rom = document.createElement('div');
     rom.className = 'rom';
     rom.textContent = p.rom;
+    if (p.arco) { // los arcos del juego completo: «ARCO» en pequeño encima del número
+      const s = document.createElement('small');
+      s.textContent = 'ARCO';
+      rom.prepend(s);
+    }
     const det = document.createElement('div');
     det.className = 'det';
     const b = document.createElement('b');
