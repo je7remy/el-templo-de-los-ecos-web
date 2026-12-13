@@ -581,6 +581,15 @@ h2 {
   transition: .6s
 }
 
+#pisos .piso .rom small {
+  display: block;
+  font-family: "Pixel", monospace;
+  font-size: 12px;
+  letter-spacing: .12em;
+  text-align: center;
+  color: var(--gris)
+}
+
 #pisos .piso .det {
   position: absolute;
   left: 24px;
