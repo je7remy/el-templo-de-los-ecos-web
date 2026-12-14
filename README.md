@@ -5,7 +5,7 @@ Es un sitio estático (HTML, CSS y JavaScript sin dependencias ni paso de compil
 
 **En línea:** https://je7remy.github.io/el-templo-de-los-ecos-web/
 
-**Demo:** [itch.io](https://je7remy.itch.io/el-templo-de-los-ecos) · [Game Jolt](https://gamejolt.com/games/el-templo-de-los-ecos/1125296)
+**Jugar:** [itch.io](https://je7remy.itch.io/el-templo-de-los-ecos) · [Game Jolt](https://gamejolt.com/games/el-templo-de-los-ecos/1125296)
 
 ## Estructura
 
@@ -20,7 +20,7 @@ Es un sitio estático (HTML, CSS y JavaScript sin dependencias ni paso de compil
 │   └── responsive.css    Móvil y movimiento reducido
 ├── js/                   Módulos ES (type="module")
 │   ├── main.js           Punto de entrada: arranca cada parte
-│   ├── config.js         Enlace de la demo en itch.io
+│   ├── config.js         Enlace del juego en itch.io
 │   ├── datos.js          Textos e imágenes de entidades, pisos y galería
 │   ├── util.js           Utilidades compartidas
 │   ├── audio.js          Música, capa generativa de terror cósmico y efectos
@@ -32,7 +32,7 @@ Es un sitio estático (HTML, CSS y JavaScript sin dependencias ni paso de compil
 │   ├── pisos.js          Acordeón de los pisos
 │   ├── galeria.js        Galería de capturas
 │   ├── interfaz.js       Cartas 3D y sonidos de la interfaz
-│   └── demo.js           Botones de la demo: enlazan a itch.io
+│   └── demo.js           Botones de jugar: enlazan a itch.io
 ├── assets/
 │   ├── img/
 │   │   ├── capturas/     Capturas 1600×900 y miniaturas 480×270 (WebP)
@@ -72,7 +72,7 @@ Si el repositorio se llama de otra forma, cambia esa dirección en `index.html` 
 
 - **Textos de entidades, pisos y galería:** `js/datos.js`.
 - **Textos fijos** (historia, características, Vigilia, compra): `index.html`.
-- **Enlace de la demo en itch.io:** `ENLACE_ITCH` en `js/config.js`. Mientras esté vacío, los botones dicen «Demo próximamente».
+- **Enlace del juego en itch.io:** `ENLACE_ITCH` en `js/config.js`. Mientras esté vacío, los botones dicen «Próximamente».
 - **Colores:** variables al principio de `css/base.css`.
 - **Qué secciones suenan con la pista de tensión:** `SECCIONES_TENSION` en `js/audio.js`.
 

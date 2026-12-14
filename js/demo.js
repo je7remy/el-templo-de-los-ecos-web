@@ -17,11 +17,11 @@ export function iniciarDemo() {
   }
 
   botones.forEach((b) => {
-    b.textContent = 'Demo próximamente';
+    b.textContent = 'Próximamente';
     b.setAttribute('aria-disabled', 'true');
     b.classList.add('pronto');
     b.addEventListener('click', (e) => {
-      // En la portada lleva a la sección de la demo; allí no hace nada.
+      // En la portada lleva a la sección de jugar; allí no hace nada.
       if (b.closest('#demo')) e.preventDefault();
     });
   });
