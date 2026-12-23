@@ -3,7 +3,7 @@
 
 import { seccion } from './audio.js';
 
-const SECCIONES = ['inicio', 'historia', 'entidades', 'pisos', 'galeria', 'rasgos', 'vigilia', 'demo'];
+const SECCIONES = ['inicio', 'historia', 'trailer', 'entidades', 'pisos', 'galeria', 'rasgos', 'vigilia', 'demo'];
 
 export function iniciarNavegacion() {
   const progreso = document.getElementById('progreso');

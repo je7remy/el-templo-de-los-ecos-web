@@ -12,7 +12,7 @@ export function iniciarDemo() {
       b.target = '_blank';
       b.rel = 'noopener';
     });
-    estado.textContent = 'Se juega gratis en el navegador, sin instalar nada · también para Windows, Linux y Android · en itch.io';
+    estado.textContent = 'Se juega gratis en el navegador, sin instalar nada · también para Windows, Linux y Android · en itch.io · con los 37 pisos abiertos desde el principio';
     return;
   }
 

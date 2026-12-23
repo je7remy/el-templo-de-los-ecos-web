@@ -74,7 +74,7 @@
   <p id="lema"></p>
   <div class="botones">
    <a class="boton" href="#demo" data-itch>▶ Jugar gratis en el navegador</a>
-   <a class="boton sec" href="#galeria">Ver capturas</a>
+   <a class="boton sec" href="#trailer">Ver el tráiler</a>
   </div>
  </div>
  <a class="bajar" href="#historia">Desciende<i></i></a>
@@ -89,6 +89,14 @@
    <p class="aparece" style="--d:3">Aquí la fuerza ayuda, pero entender ayuda más. Cada entidad obedece una regla, y aprenderla vale tanto como cualquier arma.</p>
    <p class="aparece" style="--d:4">No bajas solo. Los peregrinos te piden ayuda, te siguen o te traicionan. Al final del primer arco, tu marca decide de qué lado luchan.</p>
   </div>
+ </div>
+</section>
+
+<section id="trailer">
+ <div class="ancho">
+  <p class="rotulo aparece">TRÁILER</p>
+  <h2 class="aparece" style="--d:1">Un minuto ahí abajo</h2>
+  <video class="aparece" style="--d:2" id="video" controls playsinline preload="none" width="1280" height="720" poster="assets/video/trailer.webp" src="assets/video/trailer.mp4">Tu navegador no puede reproducir el vídeo.</video>
  </div>
 </section>
 
@@ -147,7 +155,7 @@
    <div class="carta aparece" style="--d:0"><div class="ic">I</div><h3>Reglas, no fuerza</h3><p>Luz, fuego, mirada, ruido y movimiento cambian cada combate.</p></div>
    <div class="carta aparece" style="--d:1"><div class="ic">II</div><h3>Antorcha y penumbra</h3><p>La luz te guía, pero también te delata. Apagarla te esconde y te ciega.</p></div>
    <div class="carta aparece" style="--d:2"><div class="ic">III</div><h3>Bendición o maldición</h3><p>Ayuda o abandona a los peregrinos: tu marca decide de qué lado luchan.</p></div>
-   <div class="carta aparece" style="--d:3"><div class="ic">IV</div><h3>Muerte 50/50</h3><p>Tu alma regresa con sus recuerdos, o es absorbida y despierta otra persona.</p></div>
+   <div class="carta aparece" style="--d:3"><div class="ic">IV</div><h3>Caer no es el final</h3><p>El templo todavía no te reclama: te levantas con tus almas, tus objetos, tus habilidades y tus Ecos.</p></div>
    <div class="carta aparece" style="--d:4"><div class="ic">V</div><h3>Armas, equipo y Ecos</h3><p>Todo lo que llevas se ve en tu personaje; los Ecos se acumulan piso a piso.</p></div>
    <div class="carta aparece" style="--d:5"><div class="ic">VI</div><h3>Juega como quieras</h3><p>Personaje propio, español e inglés, con teclado y ratón, mando o pantalla táctil.</p></div>
    <div class="carta aparece" style="--d:6"><div class="ic">VII</div><h3>Las almas se gastan</h3><p>Ofrécelas en el Altar, viste ropa con dones en el Taller y desbloquea el Códice, los contratos y el descenso semanal.</p></div>
@@ -170,7 +178,7 @@
 <section id="demo">
  <div class="ancho">
   <img class="capsula pix aparece" src="assets/img/capsulas/cabecera.webp" width="960" height="320" loading="lazy" alt="El Templo de los Ecos. Cada entidad obedece una regla: descúbrela o muere intentándolo.">
-  <p class="precio aparece" style="--d:1" id="demoEstado">Se juega gratis en el navegador, sin instalar nada · también para Windows, Linux y Android · en itch.io · pisos 1 a 10 con acceso libre; del 11 al 37, con código de acceso</p>
+  <p class="precio aparece" style="--d:1" id="demoEstado">Se juega gratis en el navegador, sin instalar nada · también para Windows, Linux y Android · en itch.io · con los 37 pisos abiertos desde el principio</p>
   <div class="botones aparece" style="--d:2">
    <a class="boton" href="#demo" data-itch>▶ Jugar gratis en el navegador</a>
    <a class="boton sec" href="https://je7remy.itch.io/el-templo-de-los-ecos/purchase" target="_blank" rel="noopener">Apoyar al creador</a>
@@ -199,15 +207,15 @@
    <div class="caja aparece" style="--d:1"><h3>Ficha</h3>
     <table><tbody>
      <tr><th scope="row">Desarrollador</th><td>Jeremy De La Cruz (@je7remy)</td></tr>
-     <tr><th scope="row">Estado</th><td>Juego completo, en alfa · v0.9.29 · 37 pisos en tres arcos (1-10 con acceso libre; 11-37 con código)</td></tr>
+     <tr><th scope="row">Estado</th><td>Juego completo, en alfa · v0.9.38 · 37 pisos en tres arcos, todos abiertos desde el principio</td></tr>
      <tr><th scope="row">Contenido</th><td>Sangre, violencia y terror</td></tr>
     </tbody></table>
     <div class="etiquetas" style="margin-top:12px"><span>Roguelite</span><span>Terror</span><span>Pixel art</span><span>Vista cenital</span><span>Fantasía oscura</span><span>Lovecraftiano</span></div></div>
    <div class="caja aparece" style="--d:2"><h3>Créditos</h3>
     <p>Creado por je7remy: diseño, historia, programación, arte propio y música del Arco 1.</p>
-    <p style="margin-top:.6em">Escenario: <a href="https://pingupollas.itch.io/knowledge-temple">Knowledge Temple</a>, de pingupollas. Luis Zuno (ansimuz): GothicVania Church Pack y Tiny RPG Forest (CC0). Pixel-boy y AAA: <a href="https://pixel-boy.itch.io/ninja-adventure-asset-pack">Ninja Adventure</a> (CC0), gente, caballeros, isla, bote, armas, música, ambientes y sonidos del Arco 2.</p>
-    <p style="margin-top:.6em">CraftPix.net: Hambrientos, Espadachín, Tiradora y Roque; la Espectadora (Pixel Art RPG Monster Sprites, OGA-BY 3.0). Arañas y Gólem: Stephen "Redshrike" Challener y William.Thompsonj (<a href="https://opengameart.org/content/lpc-spider">LPC Spider</a>, <a href="https://opengameart.org/content/lpc-golem">LPC Golem</a>, CC-BY 3.0). Leones y lobos: tapatilorenzo (CC-BY 4.0).</p>
-    <p style="margin-top:.6em">Screaming Brain Studios y Brosnya (CC0): hormigón, metal, nieve y cueva. Kenney (CC0): sonidos de impacto y controles táctiles. Tipografías: Jersey 15 y Jacquard 24, The Soft Type Project (OFL).</p></div>
+    <p style="margin-top:.6em">Escenario del templo: <a href="https://pingupollas.itch.io/knowledge-temple">Knowledge Temple</a>, de pingupollas. Arañas: Stephen "Redshrike" Challener y William.Thompsonj (<a href="https://opengameart.org/content/lpc-spider">LPC Spider</a>, CC-BY 3.0). Leones: tapatilorenzo (CC-BY 4.0).</p>
+    <p style="margin-top:.6em">Pixel-boy y AAA, <a href="https://pixel-boy.itch.io/ninja-adventure-asset-pack">Ninja Adventure</a> (CC0): música, ambientes y muchos sonidos del Arco 2. Luis Zuno (ansimuz), GothicVania Church Pack (CC0): los proyectiles de fuego. Screaming Brain Studios (CC0): hormigón y metal. Kenney (CC0): sonidos de impacto y controles táctiles.</p>
+    <p style="margin-top:.6em">Tipografías: Jersey 15 y Jacquard 24, de The Soft Type Project (OFL). Hecho con <a href="https://godotengine.org/license">Godot Engine</a> (MIT).</p></div>
   </div>
  </div>
 </section>

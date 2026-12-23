@@ -277,6 +277,11 @@ export function encender(valor) {
   }
 }
 
+/** Mientras suena el tráiler, la música de la página se aparta. */
+export function apartar(valor) {
+  if (listo && activo) fundir(master, valor ? 0 : 1, valor ? 0.4 : 1.2);
+}
+
 /** Un efecto de sonido corto. */
 export function sonar(clave, volumen = 1, tono = 1) {
   if (!activo || !listo || !buf[clave]) return;
