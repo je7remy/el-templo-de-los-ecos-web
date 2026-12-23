@@ -31,6 +31,7 @@ Es un sitio estático (HTML, CSS y JavaScript sin dependencias ni paso de compil
 │   ├── entidades.js      Selector de entidades
 │   ├── pisos.js          Acordeón de los pisos
 │   ├── galeria.js        Galería de capturas
+│   ├── trailer.js        Calla la música de la página mientras suena el tráiler
 │   ├── interfaz.js       Cartas 3D y sonidos de la interfaz
 │   └── demo.js           Botones de jugar: enlazan a itch.io
 ├── assets/
@@ -39,6 +40,7 @@ Es un sitio estático (HTML, CSS y JavaScript sin dependencias ni paso de compil
 │   │   ├── capsulas/     Cápsula de cabecera e imagen para compartir
 │   │   ├── fondos/       Fondo de la portada
 │   │   └── sprites/      Tiras de animación (4 o 6 fotogramas)
+│   ├── video/            Tráiler en 1280×720 y su imagen fija
 │   ├── audio/
 │   │   ├── musica/       templo.mp3 y tension.mp3 (bucles de 64 s)
 │   │   └── sfx/          Efectos cortos

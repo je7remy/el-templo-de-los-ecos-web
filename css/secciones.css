@@ -566,7 +566,7 @@ h2 {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(0deg, rgba(6, 4, 5, .95) 15%, rgba(6, 4, 5, .55) 60%, rgba(6, 4, 5, .75));
+  background: linear-gradient(rgba(6, 4, 5, .9) 6%, rgba(6, 4, 5, 0) 34%), linear-gradient(0deg, rgba(6, 4, 5, .95) 15%, rgba(6, 4, 5, .55) 60%, rgba(6, 4, 5, .75));
   transition: .6s
 }
 
@@ -622,7 +622,7 @@ h2 {
 }
 
 #pisos .piso.abierto::before {
-  background: linear-gradient(0deg, rgba(6, 4, 5, .95) 10%, rgba(6, 4, 5, .15) 70%)
+  background: linear-gradient(rgba(6, 4, 5, .92) 6%, rgba(6, 4, 5, 0) 34%), linear-gradient(0deg, rgba(6, 4, 5, .95) 10%, rgba(6, 4, 5, .15) 70%)
 }
 
 #pisos .piso.abierto .rom {
@@ -634,6 +634,16 @@ h2 {
 #pisos .piso.abierto .det {
   opacity: 1;
   transform: none
+}
+
+/* tráiler */
+#trailer video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/9;
+  border: 1px solid var(--linea);
+  background: #000
 }
 
 /* galería */
