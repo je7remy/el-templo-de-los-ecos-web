@@ -94,6 +94,9 @@ nav.arriba.solida {
 }
 
 nav.arriba .marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   font-size: 26px;
   color: var(--oro);
   text-decoration: none;

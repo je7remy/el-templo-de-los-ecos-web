@@ -6,6 +6,6 @@
 | Proyectiles de fuego: GothicVania Church Pack | Luis Zuno (@ansimuz) | CC0 | Dentro de algunas capturas |
 | Sonidos e iconos de controles táctiles | Kenney | CC0 | Dentro de algunas capturas |
 | Tipografías Jacquard 24 y Jersey 15 | The Soft Type Project Authors | SIL Open Font License 1.1 (`assets/fonts/OFL_*.txt`) | Títulos y rótulos |
-| Protagonista, entidades, música, efectos de sonido e interfaz | Jeremy De La Cruz (@je7remy) | Todos los derechos reservados | Sprites, audio y capturas |
+| Logo, protagonista, entidades, música, efectos de sonido e interfaz | Jeremy De La Cruz (@je7remy) | Todos los derechos reservados | Sprites, audio y capturas |
 
 Las capturas de pantalla muestran el juego tal como es; los archivos sueltos de Knowledge Temple no se incluyen en este repositorio.
